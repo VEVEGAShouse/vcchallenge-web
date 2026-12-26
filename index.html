@@ -36,7 +36,7 @@
   </header>
 
   <!-- HERO -->
-  <div class="hero-wrap" id="heroWrap" data-dock="ink">
+  <div class="hero-wrap" id="heroWrap" data-at="opening" data-dock="ink">
   <section class="hero" aria-label="VC Challenge">
     <canvas id="swarm" aria-hidden="true"></canvas>
     <p class="hero__enter" id="heroEnter">Welcome to the room<br><span>where ~100 fund managers were made.</span></p>
@@ -49,7 +49,7 @@
   </div>
 
   <!-- STORY: ~100 managers, six moves -->
-  <section class="story" id="story" aria-label="What VC Challenge did" data-dock="ink">
+  <section class="story" id="story" data-at="story" aria-label="What VC Challenge did" data-dock="ink">
     <div class="story__stage">
       <canvas id="field" aria-hidden="true"></canvas>
       <div class="story__text">
@@ -91,30 +91,30 @@
   </section>
 
   <!-- THEY CAME AS -->
-  <section class="came" aria-label="Who joined" data-dock="lime">
+  <section class="came" data-at="came" aria-label="Who joined" data-dock="lime">
     <p class="came__line">They came as</p>
     <p class="came__word" id="cameWord">founders.</p>
     <p class="came__line came__line--b">They left as <mark>fund managers.</mark></p>
   </section>
 
   <!-- THE VISIONARY -->
-  <section class="who" aria-labelledby="who" data-dock="ink">
+  <section class="who" data-at="who" aria-labelledby="who" data-dock="ink">
     <div class="wrap who__in">
       <p class="mono who__k reveal">The visionary behind it</p>
       <h2 id="who" class="who__name reveal"><span>Virginia</span><span>E. Vegas</span></h2>
       <div class="who__grid">
         <p class="who__p reveal">Conceived VC Challenge in 2020 and took it from a prototype in Oslo to three Nordic cohorts and two European programmes.</p>
-        <p class="who__p reveal">Today she builds new ideas at <a href="https://fronttier.io" target="_blank" rel="noopener">FRONTTIER</a> and thinks out loud at <a href="https://vevegas.com" target="_blank" rel="noopener">House of Thought</a>.</p>
+        <p class="who__p reveal">Today she builds new ideas at <a href="https://fronttier.io" target="_blank" rel="noopener" data-do="fronttier">FRONTTIER</a> and thinks out loud at <a href="https://vevegas.com" target="_blank" rel="noopener" data-do="house">House of Thought</a>.</p>
       </div>
       <div class="who__cta reveal">
-        <button type="button" class="btn btn--lime" data-hi>Come say hi →</button>
-        <a class="btn btn--ghost" href="https://vevegas.com" target="_blank" rel="noopener">vevegas.com ↗</a>
+        <button type="button" class="btn btn--lime" data-hi data-do="hi">Come say hi →</button>
+        <a class="btn btn--ghost" data-do="house" href="https://vevegas.com" target="_blank" rel="noopener">vevegas.com ↗</a>
       </div>
     </div>
   </section>
 
   <!-- PROGRAMMES -->
-  <section class="prog wrap" aria-labelledby="pg" data-dock="ice">
+  <section class="prog wrap" data-at="programmes" aria-labelledby="pg" data-dock="ice">
     <h2 id="pg" class="mono label reveal">The programmes</h2>
     <div class="rows">
       <div class="row reveal"><span class="row__y">2020</span><span class="row__n">Prototype</span><span class="row__d">Norwegian startups meet venture capital.</span></div>
@@ -127,7 +127,7 @@
   </section>
 
   <!-- PLATE -->
-  <section class="plate wrap" aria-labelledby="pl" data-dock="ice">
+  <section class="plate wrap" data-at="plate" aria-labelledby="pl" data-dock="ice">
     <p id="pl" class="mono label reveal">Every fund starts with a name</p>
     <div class="plate__card reveal">
       <p class="mono plate__row"><span>Fund I</span><span>Nordic · Early stage</span></p>
@@ -136,7 +136,7 @@
     </div>
     <label class="plate__input mono reveal">
       <span>Type a name</span>
-      <input id="nameInput" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Your name">
+      <input id="nameInput" data-do="name" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Your name">
     </label>
   </section>
 
@@ -147,24 +147,24 @@
   </section>
 
   <!-- END -->
-  <section class="end" data-dock="lime">
+  <section class="end" data-at="end" data-dock="lime">
     <div class="wrap">
       <p class="end__big reveal">The challenge<br>is over.</p>
       <p class="end__big end__big--b reveal"><span>The funds<br>are investing.</span></p>
       <div class="end__call reveal">
         <p class="end__q">Curious mind? Let’s start a conversation.</p>
-        <button type="button" class="btn btn--ink" data-hi>Come say hi →</button>
+        <button type="button" class="btn btn--ink" data-hi data-do="hi">Come say hi →</button>
       </div>
     </div>
   </section>
 
   <footer class="foot wrap mono">
     <span>vcchallenge.com · 2020 — 2024</span>
-    <a class="foot__org" href="https://www.linkedin.com/company/vcchallenge/" rel="me">LinkedIn ↗</a>
-    <a class="foot__org" href="https://fronttier.io">A FRONTTIER AS project ↗</a>
+    <a class="foot__org" href="https://www.linkedin.com/company/vcchallenge/" rel="me" data-do="linkedin">LinkedIn ↗</a>
+    <a class="foot__org" href="https://fronttier.io" data-do="fronttier">A FRONTTIER AS project ↗</a>
   </footer>
 
-  <button class="dock" id="dock" data-theme="ink" type="button" data-hi aria-haspopup="dialog">
+  <button class="dock" id="dock" data-theme="ink" type="button" data-hi data-do="hi" aria-haspopup="dialog">
     <span class="dock__by"><i></i>By <b>Virginia E. Vegas</b></span>
     <span class="dock__go">Don’t be shy, come say hi →</span>
   </button>
@@ -183,7 +183,7 @@
       <button type="button" role="tab" aria-selected="false" data-tab="voice">Voice note</button>
     </div>
 
-    <form class="hi__pane is-on" data-pane="note" id="noteForm" novalidate>
+    <form class="hi__pane is-on" data-pane="note" id="noteForm" data-do="note" novalidate>
       <fieldset class="chips">
         <legend class="mono">What brings you here?</legend>
         <label><input type="radio" name="intent" value="Just curious" checked><span>Just curious</span></label>
@@ -200,10 +200,10 @@
     <div class="hi__pane" data-pane="call">
       <p class="hi__big">30 minutes on Google Meet.</p>
       <ul class="hi__list"><li>No agenda required</li><li>Ideas, programmes, or anything in between</li><li>Tuesdays and Thursdays, late morning (Spain)</li></ul>
-      <a class="hi__send" id="callLink" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1dE6NxPJ1XK5tI87Nzt3u1fD1dJmy-BuM0MPCEQLm_36YZmyafm0wydS9pkPtjTYMTvCwM5lFx" target="_blank" rel="noopener">See available times <span>→</span></a>
+      <a class="hi__send" id="callLink" data-do="call" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1dE6NxPJ1XK5tI87Nzt3u1fD1dJmy-BuM0MPCEQLm_36YZmyafm0wydS9pkPtjTYMTvCwM5lFx" target="_blank" rel="noopener">See available times <span>→</span></a>
     </div>
 
-    <form class="hi__pane" data-pane="voice" id="voiceForm" novalidate>
+    <form class="hi__pane" data-pane="voice" id="voiceForm" data-do="voice" novalidate>
       <p class="hi__big">Talk, don’t type.</p>
       <div class="rec">
         <button type="button" class="rec__btn" id="recBtn"><i></i><span>Record</span></button>
@@ -215,7 +215,7 @@
       <p class="hi__fine mono">Up to 2 minutes · Recorded in your browser</p>
     </form>
 
-    <p class="hi__fine mono hi__mail">Prefer email? <a href="mailto:hello@vevegas.com">hello@vevegas.com</a></p>
+    <p class="hi__fine mono hi__mail">Prefer email? <a href="mailto:hello@vevegas.com" data-do="note">hello@vevegas.com</a></p>
 
     <div class="hi__done" id="hiDone" hidden>
       <p class="hi__t">Thank you.</p>
@@ -226,5 +226,6 @@
   <div class="cursor" id="cursor" aria-hidden="true"></div>
 
   <script src="app.js?v=24" defer></script>
+  <script src="door.js?v=1" defer></script>
 </body>
 </html>
