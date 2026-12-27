@@ -221,3 +221,23 @@ button.btn { border: 0; cursor: pointer; font-family: var(--sans); }
 @media (max-width: 640px) { .foot { padding-bottom: 96px; flex-direction: column; gap: 8px; } }
 .foot__org { color: inherit; text-decoration: none; border-bottom: 1px solid color-mix(in srgb, currentColor 35%, transparent); }
 .foot__org:hover { border-bottom-color: currentColor; }
+
+/* ---------- the cookie notice (consent.js) ---------- */
+.ck { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; display: flex; align-items: center; justify-content: space-between; gap: 10px 28px; padding: 9px var(--pad); animation: ck .4s both; background: var(--ink); color: var(--ice); border: 1px solid color-mix(in srgb, var(--ice) 26%, transparent); border-radius: 14px; }
+@keyframes ck { from { opacity: 0; } }
+.ck p { margin: 0; font-size: 13px; line-height: 1.45; }
+.ck a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.ck div { display: flex; flex: none; gap: 8px; }
+.ck button { min-width: 96px; min-height: 32px; margin: 0; padding: 0 16px; cursor: pointer; border: 1.5px solid var(--lime); border-radius: 999px; background: none; color: var(--lime); font: 700 13px var(--sans); }
+.ck button:hover { background: var(--lime); color: var(--ink); }
+.ck :focus-visible { outline: 2px solid var(--lime); outline-offset: 2px; }
+/* above, under the bar: the foot of the screen belongs to "come say hi" */
+@media (min-width: 861px) { .ck { top: 56px; bottom: auto; left: auto; right: var(--pad); width: min(620px, 60vw); padding: 12px 14px 12px 18px; } .ck-on body { padding-bottom: 0 !important; } }
+@media (max-width: 860px) {
+  .ck { top: 56px; bottom: auto; left: var(--pad); right: var(--pad); display: block; padding: 14px 16px 16px;  }
+  .ck div { margin-top: 12px; }
+  .ck button { flex: 1; min-height: 44px; }
+}
+@media (min-width: 861px) { .ck-on body { padding-bottom: 52px; } }
+@media (prefers-reduced-motion: reduce) { .ck { animation: none; } }
+@media print { .ck { display: none; } }

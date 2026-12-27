@@ -21,10 +21,8 @@
   <meta name="twitter:image" content="https://vcchallenge.com/og.png">
   <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://fronttier.io/#org", "name": "FRONTTIER AS", "legalName": "FRONTTIER AS", "url": "https://fronttier.io/", "email": "admin@fronttier.io", "logo": "https://fronttier.io/icon-192.png", "address": {"@type": "PostalAddress", "addressLocality": "Oslo", "addressCountry": "NO"}, "founder": {"@id": "https://vevegas.com/#virginia"}, "sameAs": ["https://www.linkedin.com/company/the-fronttier/"]}, {"@type": "Person", "@id": "https://vevegas.com/#virginia", "name": "Virginia E. Vegas", "alternateName": "VE VEGAS", "url": "https://vevegas.com/", "sameAs": ["https://www.linkedin.com/in/virginia-e-vegas/"], "worksFor": {"@id": "https://fronttier.io/#org"}}, {"@type": "WebSite", "@id": "https://vcchallenge.com/#site", "url": "https://vcchallenge.com/", "name": "VC Challenge", "inLanguage": "en", "creator": {"@id": "https://vevegas.com/#virginia"}, "publisher": {"@id": "https://fronttier.io/#org"}}, {"@type": "EducationalOccupationalProgram", "name": "VC Challenge", "url": "https://vcchallenge.com/", "description": "An accelerator for emerging venture capital fund managers in the Nordics, from first idea to Fund I. Around 100 managers across three Nordic cohorts, 2020–2024.", "startDate": "2020", "endDate": "2024", "provider": {"@type": "Organization", "name": "VC Challenge", "sameAs": ["https://www.linkedin.com/company/vcchallenge/"], "founder": {"@id": "https://vevegas.com/#virginia"}}, "occupationalCategory": "Venture capital fund manager", "areaServed": ["Norway", "Sweden", "Denmark", "Finland", "Iceland"]}]}</script>
   <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Schibsted+Grotesk:wght@400;500;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=23">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css?v=24">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -131,12 +129,12 @@
     <p id="pl" class="mono label reveal">Every fund starts with a name</p>
     <div class="plate__card reveal">
       <p class="mono plate__row"><span>Fund I</span><span>Nordic · Early stage</span></p>
-      <p class="plate__name"><span id="plateName">Your name</span><br>Ventures</p>
+      <p class="plate__name"><span id="plateName" data-clarity-mask="true">Your name</span><br>Ventures</p>
       <p class="mono plate__row"><span>Status</span><span class="blink">● First close</span></p>
     </div>
     <label class="plate__input mono reveal">
       <span>Type a name</span>
-      <input id="nameInput" data-do="name" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Your name">
+      <input id="nameInput" data-clarity-mask="true" data-do="name" maxlength="22" autocomplete="off" spellcheck="false" placeholder="Your name">
     </label>
   </section>
 
@@ -162,6 +160,7 @@
     <span>vcchallenge.com · 2020 — 2024</span>
     <a class="foot__org" href="https://www.linkedin.com/company/vcchallenge/" rel="me" data-do="linkedin">LinkedIn ↗</a>
     <a class="foot__org" href="https://fronttier.io" data-do="fronttier">A FRONTTIER AS project ↗</a>
+    <span><a class="foot__org" href="privacy.html">Privacy</a> · <a class="foot__org" href="privacy.html#cookies" data-cookies>Cookies</a></span>
   </footer>
 
   <button class="dock" id="dock" data-theme="ink" type="button" data-hi data-do="hi" aria-haspopup="dialog">
@@ -183,7 +182,7 @@
       <button type="button" role="tab" aria-selected="false" data-tab="voice">Voice note</button>
     </div>
 
-    <form class="hi__pane is-on" data-pane="note" id="noteForm" data-do="note" novalidate>
+    <form class="hi__pane is-on" data-pane="note" id="noteForm" data-clarity-mask="true" data-do="note" novalidate>
       <fieldset class="chips">
         <legend class="mono">What brings you here?</legend>
         <label><input type="radio" name="intent" value="Just curious" checked><span>Just curious</span></label>
@@ -203,7 +202,7 @@
       <a class="hi__send" id="callLink" data-do="call" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ1dE6NxPJ1XK5tI87Nzt3u1fD1dJmy-BuM0MPCEQLm_36YZmyafm0wydS9pkPtjTYMTvCwM5lFx" target="_blank" rel="noopener">See available times <span>→</span></a>
     </div>
 
-    <form class="hi__pane" data-pane="voice" id="voiceForm" data-do="voice" novalidate>
+    <form class="hi__pane" data-pane="voice" id="voiceForm" data-clarity-mask="true" data-do="voice" novalidate>
       <p class="hi__big">Talk, don’t type.</p>
       <div class="rec">
         <button type="button" class="rec__btn" id="recBtn"><i></i><span>Record</span></button>
@@ -227,5 +226,6 @@
 
   <script src="app.js?v=24" defer></script>
   <script src="door.js?v=2" defer></script>
+  <script src="consent.js?v=1" defer></script>
 </body>
 </html>
